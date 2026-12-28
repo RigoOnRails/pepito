@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-azalea = { git = "https://github.com/azalea-rs/azalea", rev = "20ec6145b185e0e83e8759df2c9694974535cde4", version = "0.16.0" }
+azalea = { git = "https://github.com/azalea-rs/azalea", rev = "20ec6145b185e0e83e8759df2c9694974535cde4", version = "0.16.0", default-features = false, features = ["log"] }
 clap = { version = "4.6.10", features = ["derive", "env"] }
 tokio = { version = "1.55.1", features = ["macros", "rt-multi-thread"] }
 
