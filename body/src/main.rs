@@ -1,4 +1,4 @@
-use azalea::prelude::*;
+use azalea::{NoState, prelude::*};
 
 const ADDRESS: &str = "0.0.0.0:25566";
 
@@ -6,11 +6,8 @@ const ADDRESS: &str = "0.0.0.0:25566";
 async fn main() -> AppExit {
     let account = Account::offline("Pepito");
 
-    #[derive(Default, Clone, Component)]
-    struct State;
-
     ClientBuilder::new()
-        .set_handler(|bot, event, state: State| async {})
+        .set_handler(|bot, event, _state: NoState| async {})
         .start(account, ADDRESS)
         .await
 }
