@@ -10,7 +10,7 @@ use azalea::{
 
 use crate::{
     USERNAME,
-    plugins::gestures::{SpamCrouching, SpamJumping},
+    plugins::skills::gestures::{SpamCrouching, SpamJumping},
 };
 
 const GREETING_SPAM_CROUCHES: u8 = 2;
