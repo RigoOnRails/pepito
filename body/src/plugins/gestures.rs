@@ -24,8 +24,8 @@ pub struct SpamJumping {
 }
 
 impl SpamJumping {
-    pub fn new(remaining: u8) -> Self {
-        Self { remaining }
+    pub fn new(count: u8) -> Self {
+        Self { remaining: count }
     }
 }
 
@@ -36,9 +36,9 @@ pub struct SpamCrouching {
 }
 
 impl SpamCrouching {
-    pub fn new(remaining: u8) -> Self {
+    pub fn new(count: u8) -> Self {
         Self {
-            remaining,
+            remaining: count,
             ticks: 0,
         }
     }
