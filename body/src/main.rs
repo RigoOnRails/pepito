@@ -1,5 +1,9 @@
-use azalea::{NoState, prelude::*};
+mod plugins;
+
+use azalea::prelude::*;
 use clap::Parser;
+
+const USERNAME: &str = "Pepito";
 
 #[derive(Parser)]
 #[command(version, about)]
@@ -12,10 +16,10 @@ struct Args {
 #[tokio::main]
 async fn main() -> AppExit {
     let args = Args::parse();
-    let account = Account::offline("Pepito");
+    let account = Account::offline(USERNAME);
 
     ClientBuilder::new()
-        .set_handler(|bot, event, _state: NoState| async {})
+        .add_plugins(plugins::Plugins)
         .start(account, args.server)
         .await
 }

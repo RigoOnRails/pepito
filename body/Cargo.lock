@@ -2362,6 +2362,7 @@ version = "0.1.0"
 dependencies = [
  "azalea",
  "clap",
+ "rand 0.10.5",
  "tokio",
 ]
 
